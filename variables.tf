@@ -59,7 +59,7 @@ EOT
         v.language == null || (contains(["CSharp", "Custom", "Java", "Javascript", "Python", "PowerShell", "TypeScript"], v.language))
       )
     ])
-    error_message = "must be one of: CSharp, Custom, Java, Javascript, Python, PowerShell, TypeScript"
+    error_message = "must be one of: \"CSharp\", \"Custom\", \"Java\", \"Javascript\", \"Python\", \"PowerShell\", \"TypeScript\""
   }
   validation {
     condition = alltrue([
