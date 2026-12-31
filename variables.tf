@@ -43,7 +43,7 @@ EOT
         can(regex("^[0-9a-zA-Z](([-_0-9a-zA-Z-]{0,126})[-_0-9a-zA-Z])?$", v.name))
       )
     ])
-    error_message = "[from validate.FunctionAppFunctionName: must match ^[0-9a-zA-Z](([-_0-9a-zA-Z-]{0,126})[-_0-9a-zA-Z])?$]"
+    error_message = "must start with a letter, may only contain alphanumeric characters, dashes, underscore and up to 128 characters in length"
   }
   validation {
     condition = alltrue([
@@ -85,6 +85,6 @@ EOT
     ])
     error_message = "must not be empty"
   }
-  # Note: 3 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
+  # Note: 2 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
 
